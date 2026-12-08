@@ -1,0 +1,5 @@
+Mode: built-in image_gen generation.
+Asset: assets/images/about-building.png
+Illustrative generated architectural image; not a documented Arcade Welding project.
+
+Use case: photorealistic-natural. Asset type: photographic image asset for an industrial welding company's About Us section, to be cropped inside an existing curved arc. Primary request: a new realistic photograph of a building's steel structure, replacing a repeated welder photo. Subject: close architectural view of a modern building under construction, exposed structural steel I-beams, neatly fabricated bolted connections and diagonal steel bracing, some glass facade panels in the background. Composition: landscape photograph, strong architectural details throughout the frame, important steel details distributed along a diagonal from lower left to upper right so a curved strip crop remains recognizable. Lighting: crisp natural daylight, neutral steel and subtle blue sky reflections, detailed sharp focus, realistic materials and perspective. No people, no welding worker, no text, no logos, no watermark. This is an illustrative architectural image, not a documented company project.

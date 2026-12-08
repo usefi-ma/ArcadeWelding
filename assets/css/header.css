@@ -1,0 +1,13 @@
+.site-header { position: relative; z-index: 10; background: var(--color-charcoal); }
+.site-header__inner { min-height: var(--header-height); gap: var(--header-group-gap); }
+.brand { position: relative; flex: 0 0 auto; display: inline-flex; align-items: center; text-decoration: none; }
+.brand__logo { display: block; width: var(--header-logo-width); height: auto; }
+/* Preserve the original coloured emblem; lighten only the original wordmark. */
+.brand__logo--wordmark { position: absolute; inset: 0; clip-path: inset(0 0 0 43%); filter: brightness(0) invert(1); }
+.desktop-navigation { margin-left: auto; }
+.site-navigation { gap: var(--header-nav-gap); }
+.site-navigation__link { position: relative; display: block; padding-block: .75rem; color: var(--color-white); font-size: var(--font-size-navigation); font-weight: var(--font-weight-navigation); line-height: var(--line-height-navigation); text-decoration: none; white-space: nowrap; }
+.site-navigation__link[aria-disabled="true"] { color: var(--color-text-muted); cursor: default; }
+.site-navigation__link:hover { color: var(--color-feature); }
+.site-navigation__link.is-active::after { position: absolute; right: 0; bottom: 0; left: 0; height: 2px; background: var(--color-feature); content: ""; }
+

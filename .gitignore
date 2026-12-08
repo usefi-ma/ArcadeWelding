@@ -1,0 +1,13 @@
+# Local review outputs
+docs/previews/
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
+
+# Tooling and secrets
+node_modules/
+.env
+.env.*
+!.env.example
+.codex/
