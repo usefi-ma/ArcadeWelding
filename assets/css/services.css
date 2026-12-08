@@ -4,7 +4,7 @@
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  color: var(--color-charcoal);
+  color: var(--color-graphite);
   background: var(--color-white);
 }
 .services-preview__container { padding-block: var(--section-padding-block); }
@@ -13,8 +13,8 @@
 .services-preview__title .gradient-text { display: inline-block; }
 .services-preview__intro { margin: 0; font-size: var(--font-size-body); line-height: var(--line-height-body); }
 .services-preview__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); margin-top: var(--space-4); }
-.service-card { min-width: 0; padding-top: var(--space-3); border-top: 1px solid color-mix(in srgb, var(--color-charcoal) 15%, transparent); }
-.service-card__icon { display: inline-flex; align-items: center; justify-content: center; width: 2.75rem; height: 2.75rem; margin-bottom: var(--space-2); border-radius: 50%; color: var(--color-white); background: var(--decorative-fill); }
+.service-card { min-width: 0; padding-top: var(--space-3); border-top: 1px solid var(--color-silver); }
+.service-card__icon { display: inline-flex; align-items: center; justify-content: center; width: 2.75rem; height: 2.75rem; margin-bottom: var(--space-2); border-radius: 50%; color: var(--color-white); background: var(--color-feature); }
 .service-card__icon svg { width: 1.5rem; height: 1.5rem; }
 .service-card .service-title { margin: 0 0 var(--space-1); }
 .service-card p { margin: 0; font-size: var(--font-size-body); line-height: var(--line-height-body); }

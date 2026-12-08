@@ -9,21 +9,24 @@
 /* Rebrand here. Components inherit the palette and scale. */
 :root {
   color-scheme: dark;
-  --color-charcoal: #30353E;
-  --color-primary: #1040A0;
-  --color-secondary: #4060B0;
-  --color-accent: #7CA9F5;
-  --color-silver: #C0C0C0;
+  --color-graphite: #24272C;
+  --color-primary: #00329F;
+  --color-secondary: #77A1FD;
+  --color-accent: #CDD9FF;
+  --color-silver: #D0D3D8;
   --color-white: #FFFFFF;
-  --gradient-brand: linear-gradient(115deg, var(--color-primary), var(--color-secondary));
-  --gradient-metal: linear-gradient(115deg, var(--color-accent), var(--color-silver));
+  --gradient-main: linear-gradient(25deg, var(--color-primary) 0%, var(--color-primary) 28%, #3478DB 47%, #79C4F2 68%);
+  --gradient-service: linear-gradient(90deg, var(--color-secondary) 0%, #A4BFFF 50%, var(--color-accent) 100%);
+  --gradient-text: linear-gradient(90deg, var(--color-primary) 0%, var(--color-secondary) 55%, var(--color-accent) 100%);
+  --gradient-testimonial: linear-gradient(90deg, var(--color-primary) 0%, var(--color-primary) 28%, #3478DB 62%, #79C4F2 100%);
+  /* The lighter heading variant retains readable contrast on Graphite. */
+  --gradient-light: linear-gradient(90deg, var(--color-secondary), var(--color-accent));
   /* Dark surfaces are the default; light sections override these roles. */
   --color-text: var(--color-white);
   --color-text-muted: var(--color-silver);
-  --color-feature: var(--color-accent);
-  --decorative-fill: var(--gradient-metal);
-  --color-border: color-mix(in srgb, var(--color-white) 42%, transparent);
-  --button-background: var(--gradient-metal);
+  --color-feature: var(--color-secondary);
+  --color-border: var(--color-silver);
+  --button-background: var(--color-primary);
   --font-family: "Montserrat", Arial, sans-serif;
   --font-weight-regular: 400;
   --font-weight-medium: 500;
@@ -93,7 +96,7 @@
   --button-padding: 1.625rem;
   --button-radius: 999px;
   --button-font-size: .875rem;
-  --button-text: var(--color-charcoal);
+  --button-text: var(--color-white);
   --photo-overlay-opacity: .035;
   --hero-content-width: 52rem;
   --hero-copy-width: 30rem;
@@ -101,21 +104,20 @@
   --transition-duration: 180ms;
   --bs-body-font-family: var(--font-family);
   --bs-body-color: var(--color-text);
-  --bs-body-bg: var(--color-charcoal);
+  --bs-body-bg: var(--color-graphite);
 }
 
 /* Shared color roles for all existing light-background sections. */
 .about-preview, .services-preview, .testimonials-preview {
-  --color-text: var(--color-charcoal);
-  --color-text-muted: var(--color-charcoal);
-  --color-feature: var(--color-secondary);
-  --decorative-fill: var(--gradient-brand);
-  --button-background: var(--gradient-brand);
+  --color-text: var(--color-graphite);
+  --color-text-muted: var(--color-graphite);
+  --color-feature: var(--color-primary);
+  --button-background: var(--color-primary);
   --button-text: var(--color-white);
 }
 
-html { background: var(--color-charcoal); }
-body { margin: 0; font-family: var(--font-family); font-size: var(--font-size-body); font-weight: var(--font-weight-body); line-height: var(--line-height-base); letter-spacing: var(--letter-spacing-body); color: var(--color-text); background: var(--color-charcoal); -webkit-font-smoothing: antialiased; }
+html { background: var(--color-graphite); }
+body { margin: 0; font-family: var(--font-family); font-size: var(--font-size-body); font-weight: var(--font-weight-body); line-height: var(--line-height-base); letter-spacing: var(--letter-spacing-body); color: var(--color-text); background: var(--color-graphite); -webkit-font-smoothing: antialiased; }
 button, summary { font: inherit; }
 h1, h2, h3, h4, h5, h6, .section-label, .about-preview__label { text-transform: capitalize; }
 h1 { font-weight: var(--font-weight-hero); }
@@ -128,17 +130,19 @@ h3, h4, h5, h6 { font-weight: var(--font-weight-service-title); }
 .project-title { font-size: var(--font-size-project-title); font-weight: var(--font-weight-project-title); line-height: var(--line-height-project-title); letter-spacing: var(--letter-spacing-project-title); }
 .statistic-value { font-size: var(--font-size-statistic); font-weight: var(--font-weight-statistic); line-height: var(--line-height-statistic); letter-spacing: var(--letter-spacing-heading); }
 a { color: inherit; }
-::selection { color: var(--color-charcoal); background: var(--color-accent); }
+::selection { color: var(--color-graphite); background: var(--color-accent); }
 :focus-visible { outline: 2px solid var(--color-feature); outline-offset: 6px; }
 .site-container { width: 100%; max-width: calc(var(--container-width) + 2 * var(--page-gutter)); padding-inline: var(--page-gutter); }
-.gradient-text { color: var(--color-feature); background: var(--decorative-fill); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+.gradient-text { color: var(--color-feature); }
+:is(.hero, .industries-preview, .projects-preview) .gradient-text { background: var(--gradient-light); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+.projects-preview .project-title { color: var(--color-primary); background: var(--gradient-text); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
 .theme-button { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-3); min-height: var(--button-height); padding: .75rem var(--button-padding); border: 1px solid transparent; border-radius: var(--button-radius); font-size: var(--button-font-size); font-weight: var(--font-weight-button); line-height: var(--line-height-button); text-align: center; text-decoration: none; white-space: nowrap; transition: background var(--transition-duration), color var(--transition-duration); }
 .theme-button--primary { color: var(--button-text); background: var(--button-background); }
 .theme-button--outline { color: var(--color-white); border-color: var(--color-border); background: transparent; }
 /* Native disabled semantics; preview CTAs retain the approved visual treatment. */
 .theme-button:disabled { opacity: 1; cursor: default; }
 .button-arrow { display: inline-block; flex: 0 0 var(--button-arrow-inline-size); width: var(--button-arrow-inline-size); font-family: var(--font-family); font-size: var(--font-size-button-arrow); font-weight: var(--font-weight-regular); line-height: var(--line-height-button-arrow); text-align: center; }
-.skip-link { position: absolute; z-index: 100; top: var(--space-2); left: var(--space-2); padding: var(--space-2); color: var(--color-charcoal); background: var(--color-accent); transform: translateY(-200%); }
+.skip-link { position: absolute; z-index: 100; top: var(--space-2); left: var(--space-2); padding: var(--space-2); color: var(--color-graphite); background: var(--color-accent); transform: translateY(-200%); }
 .skip-link:focus { transform: translateY(0); }
 
 @media (max-width: 1199.98px) {

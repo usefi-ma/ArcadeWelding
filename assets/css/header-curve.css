@@ -55,7 +55,7 @@
   width: calc(var(--hero-art-width) * 1.16);
   height: calc(var(--hero-art-width) * 1.16);
   border-radius: 50%;
-  background: var(--color-charcoal);
+  background: var(--color-graphite);
 }
 .hero { background-image: none; }
 /* Place the restored copy above the header artwork, within its lower-left cutout. */

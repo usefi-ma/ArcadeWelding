@@ -11,9 +11,9 @@
   padding: 0;
   border: 0;
   border-radius: var(--button-radius);
-  color: var(--color-charcoal);
-  background: var(--decorative-fill);
-  box-shadow: 0 .25rem 1rem color-mix(in srgb, var(--color-charcoal) 30%, transparent);
+  color: var(--color-white);
+  background: var(--color-primary);
+  box-shadow: 0 .25rem 1rem color-mix(in srgb, var(--color-graphite) 30%, transparent);
   cursor: pointer;
   transition: transform var(--transition-duration);
 }
