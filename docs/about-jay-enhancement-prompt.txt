@@ -1,0 +1,6 @@
+Source: assets/images/about-jay.jpg (original company image, retained unchanged)
+Output: assets/images/about-jay-enhanced.png
+Method: built-in image_gen editing; AI-restored derivative, not a higher-resolution original.
+
+Prompt:
+Use case: identity-preserve. Input image 1 is the EDIT TARGET, an authentic company photograph, not a style reference. Perform conservative photographic restoration and upscale to a clean 1024x1024 square or higher-resolution square. Improve mild JPEG artifacts, noise, and softness only, with restrained natural sharpening and slightly clearer metal and clothing texture. Preserve the exact original photograph, framing, camera perspective, person identity, facial features, expression, pose, body proportions, cap, clothing, hands, boots, all equipment geometry, every pipe, valve, copper tank, wall, door, and floor. Do not redesign or reconstruct the scene. Preserve original natural colors and lighting. Do not beautify, stylize, change the face, add objects, invent equipment details or text, or crop. Keep the output looking like the same real archival company photo, simply a little clearer. Intended use: existing circular About Us photo on a company website. Output a full square photograph, not a circle or website mockup.
